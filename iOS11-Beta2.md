@@ -1,1 +1,1 @@
-iOS11 Beta2 
+[iOS11Beta2](https://developer.apple.com/download/services-account/download?path=/WWDC_2017/iOS_11_beta_Configuration_Profile/iOS_11_beta_Profile.mobileconfig)
